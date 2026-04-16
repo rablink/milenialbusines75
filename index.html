@@ -14,20 +14,20 @@
     }
     body {
       background-color: #f6f6f6;
-      color: #f4fd73;
+      color: #333;
       line-height: 1.6;
       background: linear-gradient(to bottom right, #d4eac8, #f6f6f6);
     }
     header, section {
-      padding: 40px 20px;
+      padding: 20px 20px;
       text-align: center;
     }
     header {
-      background-color: #0090ff;
+      background-color: #5895b9;
       color: white;
     }
     header h1 {
-      font-size: 2.5rem;
+      font-size: 1.7rem;
       margin-bottom: 10px;
     }
     header img {
@@ -38,7 +38,7 @@
     .section-title {
       font-size: 2rem;
       margin: 30px 0 20px;
-      color: #363200;
+      color: #000000;
     }
     .grid {
       display: flex;
@@ -49,21 +49,21 @@
     .card {
       background: white;
       border-radius: 10px;
-      box-shadow: 0 2px 5px rgb(186, 189, 35);
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
       padding: 20px;
-      max-width: 300px;
+      max-width: 3000px;
       text-align: left;
     }
     .card h3 {
       margin-bottom: 10px;
-      color: #000000;
+      color: #333;
     }
     .highlight {
-      color: #b2bb63;
+      color: #4e6e5d;
       font-weight: bold;
     }
     footer {
-      background: #8c960b;
+      background: #98d4ec;
       color: white;
       padding: 20px;
       text-align: center;
@@ -76,7 +76,7 @@
       margin-top: 20px;
     }
     body {
-  background: linear-gradient(rgba(255, 229, 173, 0.8), rgba(255, 238, 182, 0.8)), 
+  background: linear-gradient(rgba(185, 121, 49, 0), rgba(185, 121, 49, 0)),  
               url('background.jpg') no-repeat center center fixed;
   background-size: cover;
   color: #333;
@@ -164,7 +164,7 @@
   width: 100%;
   padding: 15px 20px;
   text-align: left;
-  background: #0090ff;
+  background: #5895b9;
   color: white;
   border: none;
   outline: none;
@@ -173,7 +173,7 @@
   transition: background 0.3s ease;
 }
 .faq-question:hover {
-  background: #ccda54;
+  background: #94bad3;
 }
 .faq-answer {
   max-height: 0;
@@ -186,7 +186,7 @@
   margin: 15px 0;
 }
 .faq-item.active .faq-answer {
-  max-height: 300px; /* cukup untuk beberapa paragraf */
+  max-height: 3000px; /* cukup untuk beberapa paragraf */
 }
 
 .slides img {
@@ -202,7 +202,7 @@
   position: fixed;
   bottom: 20px;
   right: 20px;
-  background-color: blue;
+  background: #25D366;
   color: white;
   padding: 12px 16px;
   border-radius: 50px;
@@ -217,58 +217,392 @@
 }
 
   </style>
+<style>
+  .floating-chat {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background-color: #fff;
+    color: #333;
+    padding: 12px 18px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    display: none;
+    z-index: 9999;
+    max-width: 250px;
+    animation: fadeInOut 5s ease-in-out;
+  }
+
+  @keyframes fadeInOut {
+    0% {opacity: 0; transform: translateY(20px);}
+    10% {opacity: 1; transform: translateY(0);}
+    90% {opacity: 1;}
+    100% {opacity: 0; transform: translateY(20px);}
+  }
+  .join-section {
+  background-color: #f9f9ff;
+  padding: 2rem;
+  border-radius: 12px;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+ul.checklist {
+  list-style: none;
+  padding: 0;
+}
+ul.checklist li::before {
+  content: "✔️ ";
+  margin-right: 5px;
+}
+.cta-button .btn {
+  background-color: #3a9db6;
+  color: rgb(255, 255, 255);
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  display: inline-block;
+  margin-top: 1rem;
+}
+.cta-button .btn1 {
+  background-color: #3ab66a;
+  color: rgb(255, 255, 255);
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  display: inline-block;
+  margin-top: 1rem;
+}
+.image-banner img, .gallery img {
+      width: 100%;
+      max-width: 800px;
+      margin: 20px auto;
+      display: block;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+</style>
+
+<div id="chat1" class="floating-chat">💬 “Awalnya ragu, ternyata dibimbing dari nol sampai bisa! -Dinda”</div>
+<div id="chat2" class="floating-chat">💬 “Dapet bahan promosi lengkap tinggal upload doang!” -Rani</div>
+<div id="chat3" class="floating-chat">💬 “Cuma modal HP dan kuota udah bisa bisnis online!” -Adit</div>
+<div id="chat4" class="floating-chat">💬 “Modal kecil, hasil gede. Seriusan ini peluang bagus banget!” -Intan</div>
+<div id="chat5" class="floating-chat">💬 “Dikasih caption, gambar, video. Tinggal upload aja!” -Surya</div>
+<script>
+  const chats = [
+    document.getElementById("chat1"),
+    document.getElementById("chat2"),
+    document.getElementById("chat3"),
+    document.getElementById("chat4"),
+    document.getElementById("chat5")
+  ];
+  let current = 0;
+
+  function showChat() {
+    chats.forEach((chat, index) => {
+      chat.style.display = index === current ? "block" : "none";
+    });
+    current = (current + 1) % chats.length;
+  }
+
+  showChat(); // Tampilkan pertama
+  setInterval(showChat, 3300); // Ganti setiap 6 detik
+</script>
+
 </head>
 <body>
   <header>
     <img src="raf.png" alt="Logo Brofi Business">
-    <h1>WELCOME TO <br> @milenialbusines75
+    <h1>WELCOME TO <br>@milenialbusines75
+     
 </h1>
-<h2>👥 Sudah 95.820 member bergabung!
-</h2>
-  </header>
+<section style="text-align: center; margin: 40px 0;">
+  <h2 style="font-size: 20px;">Total Member Aktif:</h2>
+  <div id="counter" style="font-size: 36px; font-weight: bold; color: #fcfcfc;">0</div>
+</section>
 
-  <section>
-    <h2 class="section-title">Join Dan Raih Keuntungan</h2>
+<script>
+let count = 0;
+let target = 80320; // Jumlah member real/tampilan
+let speed = 2;
+let counter = document.getElementById("counter");
+
+function updateCounter() {
+  if (count < target) {
+    count += Math.floor(Math.random() * 300) + 1;
+    if (count > target) count = target;
+    counter.textContent = count.toLocaleString();
+    setTimeout(updateCounter, speed);
+  }
+}
+updateCounter();
+</script>
+<style>
+.slot-terbatas {
+  position: fixed;
+  top: 25px;
+  left: -60px;
+  background: linear-gradient(45deg, #ff6b6b, #e74c3c);
+  color: white;
+  padding: 10px 40px;
+  font-weight: bold;
+  font-size: 14px;
+  transform: rotate(-45deg);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  border: 2px solid rgb(61, 139, 175);
+  z-index: 9999;
+}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    setTimeout(() => {
+      confetti({
+        particleCount: 100,
+        spread: 70,
+        origin: { y: 0.6 }
+      });
+    }, 3300);
+  });
+</script>
+Halo kak!   <p></p>        
+Aku pemilik usaha freelance dropship & reseller ini ♡✨ <p></p>  
+ㅤ╰─⋟ Tolong dibaca dulu sampai akhir ya! ⬇ <p></p>  
+Biar sama-sama paham sebelum lanjut ngobrol          
+
+  </header>
+     <p style="text-align: center; font-family: 'Poppins', sans-serif; margin-top: 24px; font-size: 16px; color: #000000;">
+  Sebelum join, silakan cek juga story dan sorotan di akun 
+  <a href="https://www.instagram.com/milenialbussines75?igsh=cWo5bjNwNXB2aG4x" target="_blank"
+     style="display: inline-block; padding: 6px 14px; margin-left: 8px; background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af); color: #fff; font-weight: 500; border-radius: 8px; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,0.15); transition: all 0.3s ease;">
+    IG resmi kami
+  </a>
+</p>
+<section>
+    <h2 class="section-title">♀ Siapa yang relate nih?</h2>
     <div class="grid">
       <div class="card">
-        <h3>LOWONGAN PEKERJAAN!</h3>
-        <p>Mau income 100rb-500rb sebulan kak??
-Bisa banget dong
-BISNIS INI SANGAT COCOK
-UNTUK  IRT,PELAJAR,KULIAH, KERJA,PENGANGGURAN untuk semua kalangan 
-⚠ BIG PROMO HANYA UTK 10 ORANG PERTAMA
- ⚠Penghasilan Minimal 100rb-500 rb/Hari !!!
-Kamu mau kan biar ATM gendut 😊 YUK JOIN 😘
-❌NO MLM
-❌NO JUDI
-❌NO MONEY GAMES
-100% halal
-      </div>
+        
+• Mahasiswa/pelajar yang pengen punya uang jajan sendiri <p></p>
+• Ibu rumah tangga yang pengen produktif dari rumah  <p></p>
+• Karyawan yang mau penghasilan tambahan  <p></p>
+• Lagi nganggur tapi pengen punya usaha  <p></p>
+• Cowok yang lagi nabung buat masa depan & calon istri   <p></p>
+• Atau kamu yang mau mandiri biar bisa beli apa pun tanpa minta orang tua <p></p>
+    </div>
+  </section>
+<div id="chat1" class="floating-chat">💬 “Awalnya ragu, ternyata dibimbing dari nol sampai bisa! -Dinda”</div>
+<div id="chat2" class="floating-chat">💬 “Dapet bahan promosi lengkap tinggal upload doang!” -Rani</div>
+<div id="chat3" class="floating-chat">💬 “Cuma modal HP dan kuota udah bisa bisnis online!” -Adit</div>
+<div id="chat4" class="floating-chat">💬 “Modal kecil, hasil gede. Seriusan ini peluang bagus banget!” -Intan</div>
+<div id="chat5" class="floating-chat">💬 “Dikasih caption, gambar, video. Tinggal upload aja!” -Surya</div>
+ 
+  <section>
+    <h2 class="section-title">Syarat join usaha freelance Dropsip Dan Reseller</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Persyaratan Untuk Bergabung: </h3>
+        
+Usia minimal 16 tahun <p></p>
+Punya akun Telegram/Nekogram & akses internet sosial media (WA, IG, FB, dll)  <p></p>
+Punya rekening sendiri / e-wallet (ShopeePay, DANA, OVO, GoPay, dll)  <p></p>
+Modal awal Rp100.000,- (sekali bayar, akses file supplier lengkap)  <p></p>
+Niat serius, mau belajar, rajin promosi, & konsisten
     </div>
   </section>
 <section>
   <h2 class="section-title">Promo Join Hari Ini 🔥</h2>
   <div style="font-size: 1.5rem; margin-bottom: 10px;">
-    <span style="text-decoration: line-through; color: #888;">Rp300.000</span>
-    <span style="color: #d9534f; font-weight: bold;"> Rp60.000 </span>
+    <span style="text-decoration: line-through; color: #000000;">Rp350.000</span>
+    <span class="tebal-bara"> 🔥Rp70.000 </span>
   </div>
   <div style="font-size: 1.2rem; color: #07180b; font-weight: bold;">
-    💥 Diskon 69% untuk 10 orang pertama!
+  💥 Diskon 75% Untuk 10 Orang Tercepat
   </div>
-  <a href="https://t.me/aldidatabase" target="_blank" class="wa-button" style="margin-top: 20px;">🎁 Klaim Sekarang</a>
 </section>
 <section>
   <h2 class="section-title">🔥 Promo Spesial Berakhir Dalam:</h2>
   <div id="countdown" style="font-size: 2rem; font-weight: bold; color: #e63946; margin-top: 10px;"></div>
-  <p style="margin-top: 10px; color: #555;">Jangan sampai kelewatan! Harga akan kembali normal ke <del>Rp70.000</del></p>
+  <p style="margin-top: 10px; color: #555;">Jangan sampai kelewatan! Harga akan kembali normal ke <del>Rp350.000</del></p>
 </section>
+<style>
+  .tebal-bara {
+    font-weight: bold;
+    font-size: 2rem;
+    color: #8f3434;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-shadow:
+      0 0 4px #ff0000,
+      0 0 8px #ff5500,
+      0 0 12px #ffaa00,
+      0 0 18px #ff6600,
+      0 0 24px #cc2200;
+    animation: baraGlow 0.8s infinite alternate;
+  }
 
+  @keyframes baraGlow {
+    0% {
+      text-shadow:
+        0 0 3px #660000,
+        0 0 6px #990000,
+        0 0 10px #cc3300,
+        0 0 14px #ff5500,
+        0 0 18px #ffaa00;
+    }
+    100% {
+      text-shadow:
+        0 0 6px #ff0000,
+        0 0 12px #ff3300,
+        0 0 18px #ff6600,
+        0 0 24px #ffaa00,
+        0 0 30px #ffcc66;
+    }
+  }
+</style>
+<section>
+  <div class="grid">
+      <div class="card">
+        <h3>Online Shop Dibagi Menjadi 2 Macam </h3>
+<h4>⿡ RESELLER</h4>
+
+Menjual kembali produk dari supplier ke pembeli. <p></p>
+Biasanya harus beli dan stok barang dulu. <p></p>
+Keuntungan didapat dari selisih harga beli dan harga jual <p></p>
+<h4>⿡ DROPSHIPPER</h4>  
+Menjual produk tanpa perlu stok barang. <p></p>
+Cukup promosikan produk, nanti supplier yang kirim langsung ke pembeli atas nama kamu        
+<p></p>Cocok buat pemula karena modalnya kecil, bahkan bisa tanpa modal sama sekali!       
+
+</div>
+<div class="grid">
+      <div class="card">
+        <h3>PENGERTIAN BISNIS</h3>
+Kita bukan MLM, bukan money game, apalagi investasi aneh-aneh    <p></p> 
+ <p></p>Usaha ini murni jual beli file supplier, sistemnya jelas dan 100% halal    
+ <p></p>Semua dilakukan secara online, jadi bisa dikerjain dari mana aja              
+ <p>ㅤ</p><h4>Cara kerjanya simpel banget:</h4> <p>ㅤ</p>
+ <p></p>Cukup manfaatkan media sosial kamu (WA, IG, FB, TikTok, dll) buat promosi dan jualan online              
+ <p></p>Bisa dilakukan sambil sekolah, kuliah, kerja, atau kegiatan lain  super fleksibel dan nggak 
+ <p></p>ganggu rutinitas!            
+ <p>ㅤ</p><p></p>Kamu bisa dapetin penghasilan sampai jutaan rupiah cuma dengan beli 1 File Supplier ini    
+ <p>ㅤ</p><p></p>Cukup promosi rutin dan jalankan sistemnya, hasilnya bisa kamu rasain sendiri!         
+ <p></p>Cuma modal sekali bayar, loh!       
+ <p></p>Harga normal: Rp350.000 
+ <p>ㅤ</p><p></p>Sekarang promo cuma Rp100.000    
+<p>ㅤ</p> <p></p>Bayar sekali seumur hidup, bisa langsung mulai usaha kamu       
+ <p></p><p>ㅤ</p><h4>Apa itu File Supplier? </h4><p>ㅤ</p>
+ <p></p>Isinya data lengkap dari supplier tangan pertama  mulai dari nomor kontak, website, sampai alamat 
+tokonya 🛍 
+ <p></p>Kamu bisa langsung kerja sama atau jual ulang produk mereka tanpa ribet!         
+ <p></p><p>ㅤ</p><h4>MANFAAT FILE SUPPLIER</h4> <p>ㅤ</p>
+ <p></p> ini bisa kamu jual kembali dan dapat keuntungan berkali-kali lipat — cukup sekali beli, untung 
+terus!    
+�
+ <p></p>� Selain itu, kamu juga bisa buka online shop sendiri, baik sistem dropship maupun reseller, dengan 
+ <p></p>produk langsung dari supplier tangan pertama. 
+ <p></p>Harga lebih murah, margin untung lebih besar! 
+ <p></p><p>ㅤ</p><h4>Perhitungan Keuntungan </h4><p></p>
+ <p></p>1 hari jual ke 1 orang = Rp100.000 
+ <p></p>Sebulan bisa tembus Rp3.000.000       
+ <p></p>Kalau 2–5 orang sehari? Wah… makin banyak deh cuannya!         
+ <p></p><p>ㅤ</p>Dan yang paling seru, semua keuntungan langsung ke rekening kamu sendiri!  <p>ㅤ</p>   
+ <p></p>Takut nggak ada yang minat? 
+ <p></p>Tenang aja, kalau kamu rajin promosi, pasti selalu ada yang beli!       
+ 
+ <p></p><p>ㅤ</p><h4>Kamu juga bakal dapet:</h4> <p>ㅤ</p>
+  <p></p>        Foto & video produk siap pakai 
+  <p></p>  Bahan promosi + testimoni member yang udah sukses 
+   <p></p>  Tips & trik biar postingan kamu viral & FYP di TikTok atau IG 
+ 
+   <p></p> <p>ㅤ</p> Usaha ini fleksibel banget, bisa dikerjain kapan aja dan berpotensi hasilin 500 ribu sampai <p>ㅤ</p>
+1 juta per hari!              
+ 
+ <p></p><p>ㅤ</p><h4>FILE SUPPLIER INI BISA DIPAKAI UNTUK BUKA ONLINE SHOP SENDIRI! </h4>
+ 
+ <p></p><p>ㅤ</p>Kamu bisa bikin toko online kamu sendiri dan jualan barang dengan harga ambilan super murah langsung 
+dari supplier tangan pertama  
+ <p></p>Artinya, keuntunganmu bisa lebih besar!    
+ 
+    <p></p> <p>ㅤ</p>Rata-rata untungnya bisa 50 ribu – 100 ribu per barang 
+ <p></p>Kalau sehari bisa jual 10 pcs aja, artinya potensi penghasilanmu bisa tembus Rp10 – 30 juta per bulan!    
+ 
+   <p></p>  <p>ㅤ</p>  <h4> SUPPLIER LENGKAP & TERPERCAYA </h4>
+ 
+ <p></p><p>ㅤ</p>Produk yang tersedia super lengkap!       
+�
+ <p></p><p>ㅤ</p>� Mulai dari baju, tas, sepatu, hijab, seprei, baju anak, aksesoris, skincare, makeup, jam tangan, alat 
+elektronik, alat rumah tangga, dan masih banyak lagi! 
+ 
+  <p></p>  <p>ㅤ</p> Supplier berasal dari berbagai kota besar seperti Jakarta, Makassar, Solo, Batam, Bandung, Surabaya, 
+Purwokerto, Depok, dan lainnya. 
+ 
+  <p></p> <p>ㅤ</p> Barang tersedia dari yang murah sampai branded, lokal maupun import  kamu bisa pilih sendiri 
+produk mana yang ingin dijual! 
+ <p>ㅤ</p>
+ <p></p>Takut jualan nggak laku karena followers dikit  
+ <p></p>Nggak perlu khawatir! 
+ <p></p>Kamu bakal dibantu dari nol, mulai dari belajar promosi sampai punya banyak calon pembeli       
+ <p>ㅤ</p>
+      <p></p>        Ada bimbingan & edukasi lengkap, tinggal kamu ikuti aja! 
+       <p></p>     Modal sekali bayar, tapi bisa hasilin jutaan tiap bulan 
+     <p></p> Fleksibel banget bisa pilih jadi dropshipper, reseller, atau buka toko sendiri 
+    <p></p> Semua halal, aman, dan profesional! 
+ <p>ㅤ</p>
+ 
+     
+<h4>Grup Bimbingan:  <p></p></h4>
+ <p></p>Tempat buat belajar bareng, tanya-tanya, dan dapet arahan langsung biar usaha kamu makin 
+lancar       <p>ㅤ</p>
+ <p></p>Grup Bahan Jualan: 
+ <p></p>Isinya lengkap banget — foto, video, caption, tips, trik, strategi, template, sampai panduan step
+by-step    
+ <p></p>Semua udah disiapin biar kamu bisa langsung mulai jualan meskipun belum pernah punya 
+pengalaman bisnis sebelumnya! 
+ <p></p>Ikutin panduannya, dan siap-siap lihat hasilnya!   
+</div>
+
+  </section>
+  <section class="image-banner">
+    
+    
+      <img src="ya.jpg" alt="Banner Utama Smart Study Center" />
+      
+</section>
   <section>
     <h2 class="section-title">Kata Motivasi</h2>
     <p>"Orang yang sukses sangat menyukai prosesnya, bukan hasil instan."</p>
     <p>"Kegigihan berakar dalam mimpi, maka kita juga tidak pernah menyerah."</p>
     <p>"Kesuksesan adalah sebuah perjalanan, bukan tujuan akhir."</p>
   </section>
+<section>
+  <h2 class="section-title">️️🎖️Kalo udah join kamu dapat 2 Bisnis utama :</h2>
+  <p>*Klik Untuk Penjelasannya</p>
+  <div class="faq">
+    <div class="faq-item">
+      <button class="faq-question">1. RESELLER </button>
+      <div class="faq-answer">
+    Menjual kembali produk dari supplier ke pembeli. <p></p>
+Biasanya harus beli dan stok barang dulu. <p></p>
+Keuntungan didapat dari selisih harga beli dan harga jual   
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">️️️️️️2. DROPSHIPER</button>
+      <div class="faq-answer">
+      <p></p> Menjual produk tanpa perlu stok barang. 
+<p></p>Cukup promosikan produk, nanti supplier yang kirim langsung ke pembeli atas nama kamu        
+<p></p>Cocok buat pemula karena modalnya kecil, bahkan bisa tanpa modal sama sekali!       
+
+</p>
+      </div>
+    </div>
+   
+</section>
 <section style="text-align: center; padding: 40px 20px;">
   <h2 class="section-title">📱 Video Singkat Testimoni Full Bimbingan</h2>
   <video controls style="width: 320px; height: 570px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.2);">
@@ -279,6 +613,8 @@ Kamu mau kan biar ATM gendut 😊 YUK JOIN 😘
     Video singkat testi
   </p>
 </section>
+
+
   <section>
   <h2 class="section-title">Testimoni</h2>
   <div class="testimonial-slider">
@@ -295,7 +631,6 @@ Kamu mau kan biar ATM gendut 😊 YUK JOIN 😘
   </div>
 </section>
 
-
   <section>
     <h2 class="section-title">Alasan Join</h2>
     <div class="grid">
@@ -311,7 +646,10 @@ Kamu mau kan biar ATM gendut 😊 YUK JOIN 😘
   <section>
     <h2 class="section-title">Cara Join</h2>
     <div class="steps">
-
+      <div class="step">
+        <img src="wa.png" alt="WA">
+        <div>Chat admin melalui DM/WA</div>
+      </div>
       <div class="step">
         <img src="chat.png" alt="Chat">
         <div>Ketik 'fix join' lalu kirim ke admin</div>
@@ -319,19 +657,21 @@ Kamu mau kan biar ATM gendut 😊 YUK JOIN 😘
       <div class="step">
         <img src="bayar.png" alt="Bayar">
         <div>Lakukan pembayaran</div>
+      </div> 
+      <div class="step">
+        <img src="form.png" alt="Form">
+        <div>Mengisi form member baru</div>
+      </div> 
+       <div class="step">
+        <img src="class.png" alt="Class">
+        <div>Mengikuti class bimbingan</div>
       </div>
+     
       <div class="step">
         <img src="grup.png" alt="Grup">
         <div>Masuk semua fasilitas grup</div>
       </div>
-      <div class="step">
-        <img src="class.png" alt="Class">
-        <div>Mengikuti class bimbingan</div>
-      </div>
-      <div class="step">
-        <img src="form.png" alt="Form">
-        <div>Mengisi form member baru</div>
-      </div>
+    
       
 </a>
 
@@ -343,18 +683,38 @@ Kamu mau kan biar ATM gendut 😊 YUK JOIN 😘
   <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto 20px;">
     Kesempatan tidak datang dua kali. Sekarang waktu terbaik untuk memulai perjalananmu menuju penghasilan tambahan dan kebebasan finansial. Jangan tunda!
   </p>
-  <a href="https://wa.me/6285784148853" target="_blank" class="wa-button" style="font-size: 1.1rem; color: white;">
-    💬 Aku Siap Join Sekarang!
-  </a>
+  <!-- Sudah kamu punya wa-button, tapi bisa diganti seperti ini agar lebih UI -->
+<a href="https://wa.me/6283899853303" class="wa-button" style="position: fixed; bottom: 20px; right: 20px; border-radius: 50px; background-color: #3ab66a; color: #fff; padding: 14px 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.3); font-size: 1rem;">
+  💬 Chat Admin
+</a>
+
 </section>
 <section>
   <h2 class="section-title">Cek Surat Legalitas</h2>
   <p>Untuk memastikan legalitas usaha dan surat resmi kami, silakan cek melalui link berikut:</p>
   <div style="margin-top: 20px;">
-    <a href="https://docs.google.com/document/u/0/d/1P-9LXxF2QNFGvqD9_aUi6izz4EjTG1JEOoY2VucoHcE/mobilebasic" target="_blank" style="display: inline-block; margin: 10px; background-color: #0090ff; color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none;">SURAT LEGALITAS</a>
+    <a href="https://docs.google.com/document/d/1P-9LXxF2QNFGvqD9_aUi6izz4EjTG1JEOoY2VucoHcE/edit?usp=drivesdk" target="_blank" style="display: inline-block; margin: 10px; background-color:  #5895b9; color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none;">SURAT LEGALITAS</a>
   </div>
 </section>
-</script>
+<section>
+   <h2 class="section-title">WAJIB DIPERHATIKAN !</h2>
+    <div class="card"> 
+       
+      <p>❌Bukan judi online.
+</p>
+<p>❌Bukan money game/MLM.</p>
+<p>❌Bukan bisnis abal-abal.
+</p>   
+<p>❌Tanpa target penjualan.
+</p>
+<p>❌Tanpa KTP.
+</p>
+<p>❌Tanpa bagi hasil.</p>
+<p>❌Tanpa tuntutan waktu.
+</p>❌Tanpa install aplikasi.
+</p>
+</div>
+  </section>
 <section>
   <h2 class="section-title">FAQ - Pertanyaan yang Sering Diajukan</h2>
   <div class="faq">
@@ -367,7 +727,7 @@ Kamu mau kan biar ATM gendut 😊 YUK JOIN 😘
     <div class="faq-item">
       <button class="faq-question">Berapa biaya untuk join?</button>
       <div class="faq-answer">
-        <p>Harga normal 200K, tapi saat ini sedang promo hanya <strong>70K saja</strong>! Hemat <strong>85%</strong>!</p>
+        <p>Harga normal 350K, tapi saat ini sedang promo hanya 70,000 </p>
       </div>
     </div>
     <div class="faq-item">
@@ -376,6 +736,8 @@ Kamu mau kan biar ATM gendut 😊 YUK JOIN 😘
         <p>Tidak. Tidak ada target, semua dijalankan dengan fleksibel tanpa tekanan.</p>
       </div>
     </div>
+    
+
     <div class="faq-item">
       <button class="faq-question">Apakah ini termasuk MLM atau money game?</button>
       <div class="faq-answer">
@@ -388,6 +750,23 @@ Kamu mau kan biar ATM gendut 😊 YUK JOIN 😘
         <p>Tenang, kamu akan mendapatkan <strong>full bimbingan</strong> sampai bisa! Mulai dari nol pun bisa sukses.</p>
       </div>
     </div>
+  </div>
+</section>
+<section class="join-section">
+  <h2 class="section-title">🚀 Siap Gabung dan Mulai Bisnis Sekarang?</h2>
+  <p><strong>SESUDAH MEMBACA PENJELASAN BISNIS NYA, KAKAK SIAP JOIN BISNIS & MENYELESAIKAN BIAYA ADMINISTRASI HANYA (1x seumur hidup)?</strong></p>
+  
+  <p>✅ Setelah pembayaran biaya pendaftaran/registrasi member baru, kakak akan langsung diarahkan ke:</p>
+  <ul class="checklist">
+    <li>Grup fasilitas bisnis lengkap</li>
+    <li>Class bimbingan bisnis bersama pembisnis pemula lainnya</li>
+    <li>Full bimbingan & pendampingan sampai paham</li>
+  </ul>
+  
+  <p><strong>JIKA BERMINAT, CHAT ADMIN SEKARANG DENGAN KETIK:</strong></p>
+  <div class="cta-button">
+    <a href="https://t.me/vrrysnz" class="btn">📩 JOIN DI TELE</a>
+      <a href="https://wa.me/6283899853303" class="btn1">📩 JOIN DI WA</a>
   </div>
 </section>
 
@@ -451,5 +830,9 @@ Kamu mau kan biar ATM gendut 😊 YUK JOIN 😘
 </script>
 
 </body>
+
 </html>
+
+
+
 
